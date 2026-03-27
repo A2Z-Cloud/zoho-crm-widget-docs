@@ -1,0 +1,26 @@
+plugins = []
+headers = []
+redirects = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "C:\\Users\\Pranesh\\Downloads\\Cowork space\\sp-system\\projects\\a2z-zoho-crm-widget-docs\\docs-site"
+publishOrigin = "default"
+base = "C:\\Users\\Pranesh\\Downloads\\Cowork space\\sp-system\\projects\\a2z-zoho-crm-widget-docs\\docs-site"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
